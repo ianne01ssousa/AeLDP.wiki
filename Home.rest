@@ -1,0 +1,93 @@
+atividade da folha 
+*Questão 01*
+1- Pegar a escada;
+2-Posicionar a escada embaixo da lâmpada;
+3-Buscar a lâmpada reserva;
+4-Subir na escada;
+5-Retirar a lâmpada velha;
+6-Colocar a lâmpada reserva;
+7-Descer da escada;
+8-Guardar a escada.
+*Questão 02*
+1-Obter os números A e B
+2-Decompor os números A e B em fatores primos 
+3-Escrever os números de forma fatorada
+4-Pegas os fatores comuns com menor expoente 
+5-Resolver as potências
+6-Multiplicar os resultados 
+*Questão 03*
+1-Atravessar com o bode
+2-Voltar sem o bode
+3-Levar o lobo
+4-Voltar com o bode
+5-Deixar o bode
+6-Levar a alfafa
+7-Voltar sem a alfafa
+8-Levar o bode
+*Questão 04*
+1-Levar 2 canibais 
+2-Voltar com 1 canibal
+3-Levar 2 canibais 
+4-Voltar com 1 canibal 
+5-Levar 2 jesuítas 
+6-Voltar com 1 jesuíta e 1 canibal 
+7-Levar 2 jesuítas 
+8-Voltar com 1 canibal 
+9-Levar 2 canibais 
+*Questão 04*
+1-Mover a haste 1 para a torre C
+2-Mover a haste 2 para a torre B
+3-Mover a haste 1 para a torre B
+4-Mover a haste 3 para a torre C
+5-Mover a haste 1 para a torre A
+6-Mover a haste 2 para a torre C
+7-Mover a haste 1 para a torre C
+*Questão 06*
+1-Sra.Amanda não entrou no elevador 
+2-Sra.Camula comprou a gravata 
+3-A gravata foi comprada no Segundo andar
+4-Bete recebeu a bolsa no dia seguinte, logo, ela não comprou a bolsa
+5-Outra mulher deu a bolsa pra bete, essa mulher saiu no segundo andar com a bete, logo ela é a Camila 
+6-Elisa foi a sexta pessoa a sair, logo, ela saiu no sexto andar 
+7-Livros vendidos no térreo, se amanda não entrou, logo ela comprou os livros 
+8-Filomena saiu no 5° andar com o candeeiro
+então se conclui que:
+•Amanda: comprou livros (no térreo)
+•Camila: comprou a bolsa (no 2° andar)
+•Bete: comprou o chapéu (no 3° andar)
+•Divina: comprou o vestido (no 4° andar)
+•Filomena: comprou o candeeiro (no 5° andar)
+•Elisa: comprou a graça (no 6° andar)
+*Questão 07*
+1- Despejar o barril B no barril A
+2-Despejar o barril C no barril A
+3-Despejar o barril A no barril B
+4-Despejar o barril B no barril C
+5-Despejar o barril C no barril A
+6-Despejar o barril B no Barril C
+7-Despejar o barril A no Barril B
+8-Despejar o barril B no barril C
+9-Despejar o barril B no barril A
+10-Despejad o Barril C no barril B
+*Questão 09*
+1-João ensaia com o violinista, então logo, ele não é violoncelista
+2-Antônio não é pianista 
+3-Francisco é pianista 
+4-Se João não é pianista, não é violoncelista, logo ele é Harpista 
+5-Logo Francisco é pianista 
+6-E Antônio é violoncelista
+*Questão 09*
+não consegui realizar 
+*Questão 10*
+1-Gumercindo venceu Bernabé no salto a distância 
+2-Teodoro chegou através de Gumercindo no dardo, logo, Gumercindo foi melhor que Teodoro 
+3-Bernabé não venceu os 100m, logo, outro vendeu 
+sendo assim
+•Gumercindo = salto
+•Teodoro = dardo
+•Bernabé = dardo
+logo, Bernabé também está nos 100m, mas não em 1° lugar, logo ele está no 2° ou 3° lugar 
+podemos concluir então:
+• Gumercindo: 1° lugar no salto a distância 
+• Teodoro: 1° lugar no arremesso de dardo
+• Bernabé: 2° ou 3° lugar nos 100 m rasos
